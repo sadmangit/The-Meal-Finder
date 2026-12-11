@@ -32,3 +32,19 @@
       <small class="d-block mt-2 opacity-75">Second box: how many results to show</small>
     </div>
   </header>
+  <main class="container py-5 flex-grow-1">
+    <div id="message" class="text-center text-muted fs-5 mb-4" aria-live="polite">Search for a meal to get started.</div>
+    <div id="results" class="row g-4"></div>
+    <div class="text-center mt-5">
+      <button id="showAllBtn" class="btn btn-dark btn-lg d-none">SHOW ALL</button>
+    </div>
+  </main>
+
+  <footer class="site-footer text-center py-4">
+    <p class="mb-1 fw-semibold">🍽️ MealFinder</p>
+    <p class="mb-0 small">Recipe data from <a href="https://www.themealdb.com/" target="_blank" rel="noopener">TheMealDB</a> · © <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
