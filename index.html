@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -8,7 +9,7 @@
 </head>
 <body class="d-flex flex-column min-vh-100">
 
-    <header class="site-header">
+  <header class="site-header">
     <nav class="navbar navbar-dark">
       <div class="container">
         <a class="navbar-brand fw-bold" href="#top">🍽️ Meal<span>Finder</span></a>
@@ -21,8 +22,8 @@
       <form id="searchForm" class="row g-2 justify-content-center search-box">
         <div class="col-12 col-md-6">
           <input type="text" id="mealInput" class="form-control form-control-lg" placeholder="e.g. chicken, pasta, cake" required>
-        </div>  
-          <div class="col-6 col-md-3">
+        </div>
+        <div class="col-6 col-md-3">
           <input type="number" id="limitInput" class="form-control form-control-lg" min="1" value="3" required aria-label="How many results do you want to see?" placeholder="How many?">
         </div>
         <div class="col-6 col-md-3 d-grid">
@@ -32,6 +33,7 @@
       <small class="d-block mt-2 opacity-75">Second box: how many results to show</small>
     </div>
   </header>
+
   <main class="container py-5 flex-grow-1">
     <div id="message" class="text-center text-muted fs-5 mb-4" aria-live="polite">Search for a meal to get started.</div>
     <div id="results" class="row g-4"></div>
