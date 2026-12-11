@@ -7,3 +7,6 @@ body { background: #f8f5f0; }
 .meal-card:hover { transform: translateY(-5px); }
 .meal-card img { height: 230px; object-fit: cover; }
 .meal-id { font-size: .8rem; }
+.instructions { max-height: 150px; overflow-y: auto; white-space: pre-line; font-size: .9rem; color: #4b5563; }
+.site-footer { background: #1f2937; color: #9ca3af; }
+.site-footer a { color: #fbbf24; }
