@@ -13,3 +13,5 @@ form.addEventListener("submit", function (event) {
   event.preventDefault();
   searchMeals(mealInput.value.trim(), parseInt(limitInput.value, 10));
 });
+
+
